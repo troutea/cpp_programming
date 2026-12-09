@@ -17,6 +17,7 @@ Technologies Required: C++ programming language, Data Structures, Basic Searchin
  What are the details: get and set the studenst name  : COMPLETE
 
  Step2 
+ Craate a hashmap , this will hold the course and the grades , its a pairing , the subjects and the grades 
  Once the student details are in, the use a class to take in their results and calculaate
  number of courses
  grades earned
